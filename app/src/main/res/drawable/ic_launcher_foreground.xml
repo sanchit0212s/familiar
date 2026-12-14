@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The in-app figure (ui/FamiliarFigure.kt) in its own 200-unit coordinates, scaled
+     into the 66dp safe zone: figure point (100,104) lands on the icon centre (54,54).
+     The spark sits 6 units lower than in the app so it stays inside the safe circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.4"
+        android:scaleY="0.4"
+        android:translateX="14"
+        android:translateY="12.4">
+        <path android:fillColor="#A99CFF" android:pathData="M60,98L57,50Q57,44 62,47L96,66Z" />
+        <path android:fillColor="#A99CFF" android:pathData="M140,98L143,50Q143,44 138,47L104,66Z" />
+        <path android:fillColor="#A99CFF" android:pathData="M46,146C46,98 68,62 100,62C132,62 154,98 154,146C154,168 137,176 100,176C63,176 46,168 46,146Z" />
+        <path android:fillColor="#7A6AF2" android:pathData="M65,84L63,59L81,69Z" />
+        <path android:fillColor="#7A6AF2" android:pathData="M135,84L137,59L119,69Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M71,118a9,11 0 1,0 18,0a9,11 0 1,0 -18,0z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M111,118a9,11 0 1,0 18,0a9,11 0 1,0 -18,0z" />
+        <path android:fillColor="#1B1730" android:pathData="M74.5,119a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+        <path android:fillColor="#1B1730" android:pathData="M114.5,119a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+        <path android:fillColor="#FFB347" android:pathData="M100,25Q100,36 111,36Q100,36 100,47Q100,36 89,36Q100,36 100,25Z" />
+    </group>
+</vector>

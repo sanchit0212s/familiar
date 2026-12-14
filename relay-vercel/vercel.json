@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": { "api/relay.mjs": { "maxDuration": 300 } },
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/relay?op=mcp" },
+    { "source": "/mcp/:key", "destination": "/api/relay?op=mcp&key=:key" },
+    { "source": "/phone/poll", "destination": "/api/relay?op=poll" },
+    { "source": "/phone/reply", "destination": "/api/relay?op=reply" },
+    { "source": "/health", "destination": "/api/relay?op=health" },
+    { "source": "/selftest", "destination": "/api/relay?op=selftest" }
+  ]
+}

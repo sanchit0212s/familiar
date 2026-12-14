@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The figure's silhouette at status-bar size, for notifications. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <group
+        android:scaleX="0.4"
+        android:scaleY="0.4"
+        android:translateX="-4"
+        android:translateY="-5.6">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M60,98L57,50Q57,44 62,47L96,66Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M140,98L143,50Q143,44 138,47L104,66Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M46,146C46,98 68,62 100,62C132,62 154,98 154,146C154,168 137,176 100,176C63,176 46,168 46,146Z M71,118a9,11 0 1,0 18,0a9,11 0 1,0 -18,0z M111,118a9,11 0 1,0 18,0a9,11 0 1,0 -18,0z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M100,25Q100,36 111,36Q100,36 100,47Q100,36 89,36Q100,36 100,25Z" />
+    </group>
+</vector>

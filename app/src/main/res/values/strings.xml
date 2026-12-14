@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Lets AI agents you connect read this screen and tap, type and swipe on it, so they can use the phone for you. Only agents holding this phone\'s access key can reach it.</string>
+</resources>
