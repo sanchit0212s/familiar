@@ -20,7 +20,7 @@ On the same Wi-Fi, Claude Code can also talk to the phone directly, with no rela
 
 ### 1. Install the app
 
-Open the [latest release](../../releases/tag/familiar-latest) on the phone, download `familiar.apk`, open it and allow installing from that source when Android asks. Every push to `main` rebuilds it on GitHub Actions, after the tests pass.
+On the phone, download **[familiar.apk](https://github.com/sanchit0212s/familiar/raw/main/download/familiar.apk)**, open it and allow installing from that source when Android asks. Works on Android 8 and up.
 
 ### 2. Give it its abilities
 
